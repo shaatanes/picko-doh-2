@@ -9,9 +9,9 @@ NODE_ENV = "production"
 [[d1_databases]]
 binding = "DB"
 database_name = "doh_subscription_db"
-database_id = "d4b9af24-9fe0-49c6-a653-24ace0d3189b" # Put your D1 database UUID here
+database_id = "e2a930d3-ef9a-429a-811e-b842f540f712" # Put your D1 database UUID here
 migrations_dir = "migrations"
 
 [[kv_namespaces]]
 binding = "KV"
-id = "46af46ddee494f13b16a1cc696621245" # Put your KV namespace ID here
+id = "a95aeb5cd7f34684b0368d73b88aaea3" # Put your KV namespace ID here
